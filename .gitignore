@@ -1,0 +1,9 @@
+# Files Coffee Launcher makes when it runs (each user's own settings and logs)
+CoffeeLauncher.ini
+monitor_modes.txt
+logs/
+
+# Built files: CoffeeLauncher.exe goes on the Releases page, not in the code
+*.exe
+*.pdb
+SHA256SUMS.txt
